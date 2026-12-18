@@ -1,0 +1,19 @@
+# Rust
+/target
+Cargo.lock
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+outputs/
+.venv/
+
+# Large binary files
+*.wav
+*.exe
+
+# OS
+.DS_Store
+Thumbs.db
